@@ -1,0 +1,1 @@
+###  Este sistema permite a gestão das solicitações, reclamações dos clientes de uma empresa que possua um call-center. Logo os usuários serão Atendentes e Supervisores (que executam as mesmas atividades dos Atendentes e ainda podem ver uma tela com gráficos e cadastrar).
